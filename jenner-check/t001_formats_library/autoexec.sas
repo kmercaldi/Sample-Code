@@ -1,10 +1,12 @@
 /* cap input rows for the captured run */
 options obs=100;
 
-/* Sample-Code's Autoexec.sas assigns SASDIR to a physical path equal to the
-   WORK directory (%let sasdir = %qsysfunc(getoption(work)); libname sasdir
-   "&sasdir";), so PROC FORMAT LIBRARY=sasdir writes to WORK.FORMATS and the
-   formats are found on the default search path. Mirror that exactly here
-   rather than aliasing sasdir to WORK, which creates a different catalog
-   that the format search would not pick up. */
-libname sasdir "%sysfunc(pathname(work))";
+/* Sample-Code's Autoexec.sas assigns SASDIR to a directory and includes
+   Formats.sas, which does PROC FORMAT LIBRARY=sasdir. SAS's format search
+   (FMTSEARCH=) is resolved by libref NAME, not physical path, and its
+   default is (WORK LIBRARY) -- a libref named SASDIR is never on that list
+   automatically, no matter what it points to. Add it explicitly so the
+   formats Formats.sas builds are actually found when applied below,
+   matching what the repo's real SAS session would need too. */
+libname sasdir (work);
+options fmtsearch=(sasdir work);

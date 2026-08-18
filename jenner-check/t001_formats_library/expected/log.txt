@@ -1,5 +1,6 @@
 NOTE: Option OBS changed to 100.
-NOTE: Library SASDIR assigned path=/tmp/work/r_1eaef7b46e19429d95db76eba3622e70/work/82483c2d-f90d-412a-b541-166f578520e4.
+NOTE: Library SASDIR uses 1 concatenated paths.
+NOTE: Option FMTSEARCH changed to SASDIR WORK.
 NOTE: PROC FORMAT library=SASDIR
 
 NOTE: FORMAT all defined (1 ranges).
@@ -19,10 +20,10 @@ NOTE: DATA demo
 NOTE: Processing inline DATALINES (4 lines)
 
 NOTE: Read 4 rows from DATALINES.
-NOTE: Wrote demo (4 rows, 5 columns).
+NOTE: Wrote demo (4 rows, 4 columns).
 NOTE: DATA elapsed:
   wall  0.00 seconds
   cpu   0.00 seconds
 NOTE: PROC PRINT data=demo
 
-NOTE: PROC PRINT completed: 4 observations printed, 5 variables
+NOTE: PROC PRINT completed: 4 observations printed, 4 variables

@@ -139,16 +139,16 @@ proc format library=sasdir;
  ============================================================================================;
 data demo;
      length gender race status ccicat 8;
-     input gender race status ccicat pct;
-     format gender gender. race race. status status. ccicat ccicat. pct autopct.;
+     input gender race status ccicat;
+     format gender gender. race race. status status. ccicat ccicat.;
      datalines;
-1 1 0 0 0.4567
-2 2 1 3 0.0089
-9 9 1 2 0.9999
-1 3 0 1 0.0000
+1 1 0 0
+2 2 1 3
+9 9 1 2
+1 3 0 1
 ;
 run;
 
 proc print data=demo noobs label;
-     var gender race status ccicat pct;
+     var gender race status ccicat;
      run;
