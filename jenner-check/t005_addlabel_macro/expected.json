@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:45:00Z",
+  "_captured_run_id": "capture",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA t03",
+    "NOTE: PROC SORT data=t03",
+    "NOTE: PROC PRINT data=t03"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

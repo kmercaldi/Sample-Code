@@ -1,0 +1,10 @@
+
+ code                              desc  Myocardial infarction flag  Congestive heart failure flag  Peripheral vascular disease flag  Any malignancy flag  Metastatic solid tumor flag  HIV/AIDS flag
+-----  --------------------------------  --------------------------  -----------------------------  --------------------------------  -------------------  ---------------------------  -------------
+41011  AMI anterolateral episode                                Yes                             No                                No                   No                           No             No
+4280   CHF unspecified                                           No                            Yes                                No                   No                           No            Yes
+4439   Peripheral vascular disease NOS                           No                             No                               Yes                   No                           No            Yes
+4359   Transient cerebral ischemia NOS                           No                             No                                No                   No                           No            Yes
+25000  Diabetes mellitus type II                                 No                             No                                No                   No                           No             No
+25040  Diabetes w renal manifest type I                          No                             No                                No                   No                           No             No
+1961   Malig neopl bronchus/lung                                 No                             No                                No                   No                          Yes             No

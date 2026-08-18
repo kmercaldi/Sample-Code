@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T15:35:00Z",
+  "_captured_run_id": "capture",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT gender defined (3 ranges).",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC PRINT data=col1row1",
+    "NOTE: PROC PRINT data=col1row2"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

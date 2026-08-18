@@ -1,0 +1,122 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library SASDIR uses 1 concatenated paths.
+NOTE: PROC FORMAT library=SASDIR
+
+NOTE: FORMAT gender defined (3 ranges).
+NOTE: DATA patvars
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote patvars (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA patvars
+
+
+NOTE: Read 10 rows from patvars.
+NOTE: Wrote patvars (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable COLCNT =       10
+NOTE: PROC SQL statement used.
+NOTE: PROC CONTENTS data=patvars
+
+NOTE: PROC CONTENTS: OUT=rowfmt created with 1 variables
+NOTE: PROC CONTENTS: data=patvars obs=10 vars=4 (NOPRINT)
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from rowfmt.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable ROWCNT =       10
+NOTE: PROC SQL statement used.
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset stats has 1 observations and 5 variables.
+NOTE: DATA col1row1
+
+
+NOTE: Read 1 rows from stats.
+NOTE: Wrote col1row1 (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting STATS (memtype=DATA).
+NOTE: Deleting ROWFMT (memtype=DATA).
+NOTE: 2 dataset(s) deleted.
+NOTE: PROC SQL 
+
+NOTE: Macro variable COLCNT =       10
+NOTE: PROC SQL statement used.
+NOTE: PROC CONTENTS data=patvars
+
+NOTE: PROC CONTENTS: OUT=rowfmt created with 1 variables
+NOTE: PROC CONTENTS: data=patvars obs=10 vars=4 (NOPRINT)
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from rowfmt.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable ROWCNT =       10
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset stats0 has 2 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC FORMAT library=SASDIR
+
+NOTE: CNTLOUT: Exported 3 format entries to rowvalues0
+NOTE: DATA rowvalues
+
+
+NOTE: Read 3 rows from rowvalues0.
+NOTE: Wrote rowvalues (3 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA stats
+
+NOTE: Stream 1 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 3 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote stats (3 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA col1row2
+
+
+NOTE: Read 3 rows from stats.
+NOTE: Wrote col1row2 (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting STATS (memtype=DATA).
+NOTE: Deleting ROWFMT (memtype=DATA).
+NOTE: Deleting STATS0 (memtype=DATA).
+NOTE: Deleting ROWVALUES0 (memtype=DATA).
+NOTE: Deleting ROWVALUES (memtype=DATA).
+NOTE: 5 dataset(s) deleted.
+NOTE: Option TITLE changed to Age (continuous) descriptive statistics row, via %DESCSTATS.
+NOTE: PROC PRINT data=col1row1
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables
+NOTE: Option TITLE changed to Gender (categorical) descriptive statistics rows, via %DESCSTATS.
+NOTE: PROC PRINT data=col1row2
+
+NOTE: PROC PRINT completed: 4 observations printed, 4 variables

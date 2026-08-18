@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T15:20:00Z",
+  "_captured_run_id": "r_4f6807f2cee749b490fe19e06c8ad8fd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT agecat defined (4 ranges).",
+    "NOTE: FORMAT gender defined (3 ranges).",
+    "NOTE: DATA base",
+    "NOTE: PROC PRINT data=base"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

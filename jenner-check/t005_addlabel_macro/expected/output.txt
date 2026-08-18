@@ -1,0 +1,14 @@
+                         Table 3 stand-in after %ADDLABEL inserts the CCI-conditions header row
+
+
+                   rowlabel        col1  rownum  statnum
+---------------------------  ----------  ------  -------
+Age (years)                  _                1        L
+Mean (SD)                    72.2 (4.5)       1        1
+Gender, n (%)                _                2        L
+Male                         6 (60%)          2        1
+Female                       4 (40%)          2        2
+CCI conditions, n                             3        L
+Myocardial infarction        2 (20%)          3        1
+Congestive heart failure     3 (30%)          3        2
+Peripheral vascular disease  1 (10%)          3        3

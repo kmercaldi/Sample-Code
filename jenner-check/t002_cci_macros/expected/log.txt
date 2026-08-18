@@ -1,0 +1,59 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT yesno defined (3 ranges).
+NOTE: DATA icd9dx
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote icd9dx (9 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cci_codes
+
+
+NOTE: Read 9 rows from icd9dx.
+NOTE: Wrote cci_codes (7 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Weight for MI = 1
+Weight for CHF = 1
+Weight for PVD = 1
+Weight for CEVD = 1
+Weight for DEMENTIA = 1
+Weight for COPD = 1
+Weight for RHEUMD = 1
+Weight for PUD = 1
+Weight for MILDLD = 1
+Weight for DIAB_NC = 1
+Weight for DIAB_C = 2
+Weight for HP = 1
+Weight for RD = 2
+Weight for CANCER = 2
+Weight for MSLD = 3
+Weight for METS = 6
+Weight for HIV = 6
+NOTE: CCI condition weights (wt1-wt17):
+wt1 = 1
+wt2 = 1
+wt3 = 1
+wt4 = 1
+wt5 = 1
+wt6 = 1
+wt7 = 1
+wt8 = 1
+wt9 = 1
+wt10 = 1
+wt11 = 2
+wt12 = 1
+wt13 = 2
+wt14 = 2
+wt15 = 3
+wt16 = 6
+wt17 = 6
+NOTE: PROC PRINT data=cci_codes
+
+NOTE: PROC PRINT completed: 7 observations printed, 8 variables

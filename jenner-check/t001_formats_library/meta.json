@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_formats_library",
+  "source_file": "Formats.sas",
+  "source_blob_sha": "091749e0f82acb253733ec8f50ac06260adf0ff0",
+  "source_commit": "e42036c2db04be809ba75c786cfc5c5333b0dbac",
+  "notes": "Formats.sas verbatim (builds the full study format library: all/yesno/clmsrc/status/agecat/gender/race/ccicat/ccifmt values plus the autopct/autodec/pvalfmt picture formats) followed by a small added DATA step + PROC PRINT that applies a few of those formats to sample values, since Formats.sas by itself only builds the catalog silently and produces no visible output on its own. SASDIR is assigned to a physical path equal to WORK's (matching the repo's own Autoexec.sas pattern of pointing SASDIR at %qsysfunc(getoption(work))) so the formats land in WORK.FORMATS and are found on the default search path."
+}

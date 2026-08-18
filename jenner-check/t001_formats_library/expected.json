@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T15:16:00Z",
+  "_captured_run_id": "r_1eaef7b46e19429d95db76eba3622e70",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT gender defined (3 ranges).",
+    "NOTE: FORMAT status defined (2 ranges).",
+    "NOTE: PICTURE autopct defined (10 ranges)",
+    "NOTE: DATA demo",
+    "NOTE: PROC PRINT data=demo"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

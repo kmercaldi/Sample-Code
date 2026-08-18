@@ -1,0 +1,28 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT agecat defined (4 ranges).
+NOTE: FORMAT gender defined (3 ranges).
+NOTE: FORMAT race defined (4 ranges).
+NOTE: FORMAT yesno defined (3 ranges).
+NOTE: DATA sasdir_de1_0_2008_bene_sample_1
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote sasdir_de1_0_2008_bene_sample_1 (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA base
+
+
+NOTE: Read 10 rows from sasdir_de1_0_2008_bene_sample_1.
+NOTE: Wrote base (10 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Baseline cohort selection criteria (jenner-check mock data).
+NOTE: PROC PRINT data=base
+
+NOTE: PROC PRINT completed: 10 observations printed, 9 variables
