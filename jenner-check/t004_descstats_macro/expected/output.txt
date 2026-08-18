@@ -1,0 +1,18 @@
+                              Age (continuous) descriptive statistics row, via %DESCSTATS
+
+
+Row Number  Row Statistic               Row Label        All Patients~N = 10
+----------  -------------  ----------------------  -------------------------
+         1              L  Age (years)
+         1              1      Mean (SD)           72.2 (4.4671641514002545)
+         1              2      Median (range)      71 (66 - 80)
+
+                            Gender (categorical) descriptive statistics rows, via %DESCSTATS
+
+
+Row Number  Row Statistic        Row Label  All Patients~N = 10
+----------  -------------  ---------------  -------------------
+         2              L  Gender, n (%)
+         2              1      Male         6 (60)
+         2              2      Female       4 (40)
+         2              9      Unknown      0 (0)

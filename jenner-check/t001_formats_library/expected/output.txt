@@ -1,0 +1,7 @@
+
+ gender           race    status     ccicat
+-------  -------------  --------  ---------
+   Male          White  Survived          0
+ Female          Black      Died  3 or more
+Unknown  Other/Unknown      Died          2
+   Male       Hispanic  Survived          1

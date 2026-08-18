@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_descstats_macro",
+  "source_file": "Macros.sas (%DESCSTATS macro, called via 03Tables.sas's %RUNSTATS wrapper in the original pipeline)",
+  "source_blob_sha": "053e8ec0143f79c9801e599aa550a22dbb4b3c32",
+  "source_commit": "e42036c2db04be809ba75c786cfc5c5333b0dbac",
+  "notes": "Caller for %DESCSTATS, unmodified from Macros.sas, exercising both its CONTINUOUS branch (age -> mean/SD, median/range) and CATEGORICAL branch (gender -> n (%) via the study GENDER. format) against a small fabricated 10-row analytic table. Only the GENDER format is built into the sasdir catalog (Formats.sas's other study formats are not needed for this bundle)."
+}

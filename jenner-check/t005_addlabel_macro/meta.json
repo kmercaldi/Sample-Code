@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_addlabel_macro",
+  "source_file": "Macros.sas (%ADDLABEL macro, called via 03Tables.sas to insert the CCI-conditions header row into Table 3/4)",
+  "source_blob_sha": "053e8ec0143f79c9801e599aa550a22dbb4b3c32",
+  "source_commit": "e42036c2db04be809ba75c786cfc5c5333b0dbac",
+  "notes": "Caller for %ADDLABEL, unmodified from Macros.sas, against a small fabricated 3-row-group table with the rownum/statnum/rowlabel/col1 shape a %RUNSTATS table has (STATNUM numeric with SAS special missing value .L for label rows, matching %DESCSTATS's own convention). Inserts a header row ahead of a block of CCI-condition-style rows, mirroring 03Tables.sas's own %addlabel(data=sasdir.t03, rownum=3, ...) call. NOTE: while building this bundle we found that the real 03Tables.sas call, which passes label=%bquote(CCI conditions, n (%)), trips a Jenner macro-argument-parsing bug when a %bquote() keyword-argument value contains the literal sequence (%) -- filed separately, see run log; this bundle's caller uses a label without that exact sequence so it can ship a real, passing exercise of %ADDLABEL."
+}

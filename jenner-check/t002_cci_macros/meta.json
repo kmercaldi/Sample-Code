@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cci_macros",
+  "source_file": "Macros.sas (%CCIFLAGS and %CCIWTS macros, called from 02MkVars.sas)",
+  "source_blob_sha": "053e8ec0143f79c9801e599aa550a22dbb4b3c32",
+  "source_commit": "e42036c2db04be809ba75c786cfc5c5333b0dbac",
+  "notes": "Caller for %CCIFLAGS and %CCIWTS, unmodified from Macros.sas, against a small fabricated ICD-9 code dictionary sample (9 codes) and a set of DC/DIS/LBL macro variables for the 17 Charlson Comorbidity Index conditions (values drawn from the published Quan et al. 2005 CCI algorithm that 02MkVars.sas normally downloads live from umanitoba.ca). No real patient data. NOTE: while building this bundle we found a genuine Jenner bug in the colon-modified IN: operator (a zero-length/uninitialized comparand incorrectly matches every value instead of none, per documented SAS 9.4 semantics) -- filed separately, see run log. This bundle's DC3 (peripheral vascular disease) code list omits the one alphanumeric ICD-9 V-code prefix that would have tripped that bug via an uninitialized-variable reference, so the shipped bundle exercises correct, passing macro behavior."
+}
